@@ -1,0 +1,10 @@
+item,value
+"Markets in WFP's published market list for Myanmar (wfp_markets_mmr.csv, all years)",314
+"Markets with any WFP food price, all years (2008-2026)",298
+"Markets with any screened quote, July 2020-July 2026",256
+"Markets with any quote in a month, July 2020-January 2021 (min-max)",84-90
+"Markets with a complete five-group basket in a month, July 2020-January 2021 (min-max)",49-59
+"Distinct markets with a complete basket at least once, July 2020-January 2021",80
+Fixed-market set (complete before February 2021 and priced afterwards),74
+States with WFP markets with a complete basket before February 2021,11
+"Markets with any quote in a month, 2024-2025 (mean)",84.6

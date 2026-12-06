@@ -1,0 +1,26 @@
+row,quantity,inference
+1,"Share unable to afford, round 1 (Dec 2021–Feb 2022), all priced states",Bootstrap percentile CI (500 joint vendor x household replicates)
+2,"Share unable to afford, round 6 (Aug–Nov 2023), highest round",Bootstrap percentile CI (500 joint vendor x household replicates)
+3,"Share unable to afford, round 9 (Jul–Nov 2025)",Bootstrap percentile CI (500 joint vendor x household replicates)
+4,"Change, Oct–Dec rounds, 2022 to 2024 (points)",Bootstrap percentile CI (500 joint replicates)
+5,"Change, Jul–Nov rounds, 2022 to 2025 (points)",Bootstrap percentile CI (500 joint replicates)
+6,Season-adjusted trend (points a year),t(4) interval combining residual and bootstrap variance
+7,"Change, Jul–Nov rounds, 2022 to 2023 (points)",Bootstrap percentile CI (500 joint replicates)
+8,"Fall, Jul–Nov rounds, 2023 to 2025 (points)",Bootstrap percentile CI (500 joint replicates)
+9,"MHWS six-group cost, round 9 / round 1, kyat",Bootstrap percentile CI (500 vendor replicates)
+10,"Parallel rate over the same fielding windows, ratio",None (ratio of observed rates)
+11,"MHWS six-group cost, round 9 / round 1, US dollars",Bootstrap percentile CI (500 vendor replicates)
+12,"WFP five-group cost, Sep 2025 / Jan 2022, kyat, fixed markets",Bootstrap percentile CI (500 market-cluster replicates)
+13,"WFP five-group cost, 2024 / Jul 2020–Jan 2021, US dollars, fixed markets",Bootstrap percentile CI (500 market-cluster replicates)
+14,"Pass-through, parallel rate to five-group cost, months 0–6","Newey-West (HAC) CI, 6 lags"
+15,"Men's construction wage, person-days of the diet, round 1",Bootstrap percentile CI (200 wage-report replicates)
+16,"Men's construction wage, person-days of the diet, round 9",Bootstrap percentile CI (200 wage-report replicates)
+17,"Households receiving remittances, round 1",Bootstrap percentile CI (500 household replicates)
+18,"Households receiving remittances, round 9",Bootstrap percentile CI (500 household replicates)
+19,"Rise in share unable if remittances removed, round 9 (points)",Bootstrap percentile CI (500 joint replicates)
+20,"Conflict elasticity, WFP markets excl. Rakhine",Cluster-robust CI (township clusters)
+21,Minimum detectable cost difference at 90th percentile of exposure,Derived from the cluster-robust SE (2.8 x SE)
+22,"Rakhine vs other states, Jan–Mar 2024 (permutation p 0.077)","Permutation over 12 placebo states (rank, minimum p 1/13)"
+23,"Rakhine vs other states, mean of post-event quarters (p 0.077)","Permutation over 12 placebo states (rank, minimum p 1/13)"
+24,"Other border states pooled vs interior, post-event (p 0.016)",Permutation over 499 random sets of 8 states
+25,"HDB / MEB food component, median",Descriptive (interquartile range across state-months)

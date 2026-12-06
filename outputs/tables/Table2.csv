@@ -1,0 +1,26 @@
+Quantity,Estimate,95% CI,n
+"Share unable to afford, round 1 (Dec 2021–Feb 2022), all priced states",56.5%,55.5–58.1,"15 states; 11,227 households"
+"Share unable to afford, round 6 (Aug–Nov 2023), highest round",73.7%,72.4–75.0,"15 states; 12,198 households"
+"Share unable to afford, round 9 (Jul–Nov 2025)",66.2%,64.9–67.5,"15 states; 11,303 households"
+"Change, Oct–Dec rounds, 2022 to 2024 (points)",0.1,−1.7–1.8,"11 states; 21,809 households"
+"Change, Jul–Nov rounds, 2022 to 2025 (points)",0.1,−1.7–1.8,"12 states; 21,640 households"
+Season-adjusted trend (points a year),0.3,−3.0–3.5,9 rounds
+"Change, Jul–Nov rounds, 2022 to 2023 (points)",7.3,5.8–9.3,"13 states; 22,802 households"
+"Fall, Jul–Nov rounds, 2023 to 2025 (points)",7.4,5.6–9.4,"14 states; 23,008 households"
+"MHWS six-group cost, round 9 / round 1, kyat",2.39,2.23–2.51,14 states
+"Parallel rate over the same fielding windows, ratio",2.37,—,—
+"MHWS six-group cost, round 9 / round 1, US dollars",1.01,0.94–1.06,14 states
+"WFP five-group cost, Sep 2025 / Jan 2022, kyat, fixed markets",3.29,2.78–3.89,74 fixed markets (45 and 12 priced in the two months)
+"WFP five-group cost, 2024 / Jul 2020–Jan 2021, US dollars, fixed markets",1.36,1.26–1.48,74 fixed markets (mean of 19 a month in 2024)
+"Pass-through, parallel rate to five-group cost, months 0–6",1.18,0.58–1.77,65 months
+"Men's construction wage, person-days of the diet, round 1",4.13,4.06–4.20,"10 states; 9,114 reports"
+"Men's construction wage, person-days of the diet, round 9",3.62,3.58–3.66,"10 states; 9,464 reports"
+"Households receiving remittances, round 1",11.0%,10.4–11.7,"11,516 households"
+"Households receiving remittances, round 9",18.7%,17.8–19.5,"11,505 households"
+"Rise in share unable if remittances removed, round 9 (points)",4.2,3.7–4.7,"11,303 households"
+"Conflict elasticity, WFP markets excl. Rakhine",0.005,−0.009–0.020,"3,132 market-months; 119 townships"
+Minimum detectable cost difference at 90th percentile of exposure,7.4%,—,same
+"Rakhine vs other states, Jan–Mar 2024 (permutation p 0.077)",122%,rank 1 of 13 states,13 states
+"Rakhine vs other states, mean of post-event quarters (p 0.077)",67%,rank 1 of 13 states,13 states
+"Other border states pooled vs interior, post-event (p 0.016)",21%,—,8 border states
+"HDB / MEB food component, median",1.81,IQR 1.71–1.97,"126 state-months, 14 states"

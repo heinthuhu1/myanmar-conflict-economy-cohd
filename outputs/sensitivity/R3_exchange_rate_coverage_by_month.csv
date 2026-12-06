@@ -1,0 +1,79 @@
+month,official,parallel,fx_index,fx_flag,in_workbook,in_compiled,note_parallel_file,status_rate_used,official_repeat,used_in_estimates
+2020-07,1371.76,,1371.76,CBM 2020,FALSE,FALSE,,official rate stands in (no parallel observation; premium assumed small),,TRUE
+2020-08,1358.4,,1358.4,CBM 2020,FALSE,FALSE,,official rate stands in (no parallel observation; premium assumed small),FALSE,TRUE
+2020-09,1322.46,,1322.46,CBM 2020,FALSE,FALSE,,official rate stands in (no parallel observation; premium assumed small),FALSE,TRUE
+2020-10,1293.4,,1293.4,CBM 2020,FALSE,FALSE,,official rate stands in (no parallel observation; premium assumed small),FALSE,TRUE
+2020-11,1299.69,,1299.69,CBM 2020,FALSE,FALSE,,official rate stands in (no parallel observation; premium assumed small),FALSE,TRUE
+2020-12,1340.78,,1340.78,CBM 2020,FALSE,FALSE,,official rate stands in (no parallel observation; premium assumed small),FALSE,TRUE
+2021-01,1331.3,,1422,parallel,FALSE,FALSE,carried from nearest observed month,February 2021 parallel value carried back one month,FALSE,TRUE
+2021-02,1407.9,1422,1422,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-03,1432.1,1450,1450,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-04,1413.79,1580,1580,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-05,1571.92,1640,1640,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-06,1646.37,1606,1606,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-07,1645.66,1637,1637,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-08,1646.25,1672,1672,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-09,1734.05,1980,1980,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-10,1867.24,1995,1995,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-11,1769.19,1798,1798,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2021-12,1761.25,1784,1784,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-01,1758.45,1782,1782,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-02,1758.96,1782,1782,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-03,1758.32,1780,1780,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-04,1833.49,2010,2010,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-05,1851.86,2080,2080,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-06,1852.74,2068,2068,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-07,1851.54,2195,2195,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-08,2025.89,2825,2825,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-09,2100.54,3450,3450,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-10,2098.89,2850,2850,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-11,2097.76,2945,2945,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2022-12,2099.95,2870,2870,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-01,2099.22,2860,2860,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-02,2100.75,2908,2908,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-03,2097.02,2890,2890,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-04,2100.15,2865,2865,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-05,2099.89,2890,2890,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-06,2079.28,2985,2985,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-07,2098.71,3160,3160,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-08,2100.18,3560,3560,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-09,2100.79,3530,3530,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-10,2099.6,3410,3410,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-11,2078.4,3360,3360,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2023-12,2100.78,3535,3535,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-01,2100.04,3505,3505,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-02,2100.49,3580,3580,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-03,2099.8,3735,3735,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-04,2099.32,3915,3915,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-05,2099.87,4030,4030,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-06,2282.36,4330,4330,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-07,2147.92,4900,4900,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-08,2098.88,5500,5500,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2024-09,2098.88,5125,5125,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),TRUE,TRUE
+2024-10,2098.88,4430,4430,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),TRUE,TRUE
+2024-11,2098.88,4525,4525,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),TRUE,TRUE
+2024-12,2098.88,4405,4405,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),TRUE,TRUE
+2025-01,2098.88,4600,4600,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),TRUE,TRUE
+2025-02,2098.9,4450,4450,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-03,2098.91,4360,4360,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-04,2081.09,4432,4432,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-05,2080.88,4402,4402,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-06,2098.97,4520,4520,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-07,2082.26,4440,4440,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-08,2099.1,4370,4370,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-09,2099.69,4250,4250,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-10,2090.01,4060,4060,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-11,2090.49,4040,4040,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2025-12,2100.17,3990,3990,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-01,2093.59,4100,4100,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-02,2100.04,3940,3940,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-03,2100.19,4070,4070,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-04,2100.1,4210,4210,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-05,2099.91,4220,4220,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-06,2099.85,4260,4260,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-07,2099.81,4340,4340,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-08,2107.95,4350,4350,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-09,,4290,4290,parallel,TRUE,TRUE,observed (compiled series),parallel rate recorded for the month (buying and selling rates),FALSE,TRUE
+2026-10,,,4290,parallel,FALSE,FALSE,carried from nearest observed month,carried forward from September 2026 (not used in any estimate),FALSE,FALSE
+2026-11,,,4290,parallel,FALSE,FALSE,carried from nearest observed month,carried forward from September 2026 (not used in any estimate),FALSE,FALSE
+2026-12,,,4290,parallel,FALSE,FALSE,carried from nearest observed month,carried forward from September 2026 (not used in any estimate),FALSE,FALSE

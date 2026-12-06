@@ -1,0 +1,14 @@
+03_conflict_economy_analysis.R started 2026-12-06 19:57:24; N_BOOT = 500; N_PERM = 999; module E bootstraps = 200
+Check 0a passed: 1069 state-months (all sources) equal the frozen cohd_state_month.csv (max abs diff 5.0e-07 kyat, 5.0e-07 USD).
+Check 0b passed: the copied resampling engine reproduces all 1069 state-month costs (max abs diff 0.0e+00 kyat).
+Check 0c passed: the share unable to afford the diet in all nine rounds equals the frozen series (max abs diff 5.0e-07).
+Check 1a passed: 728 WFP state-months from January 2021 identical to the frozen series (max rel diff 0.0e+00).
+Check 9a passed: HDB / MEB ratios for 14 states in June-August 2026 equal the frozen series (max abs diff 4.6e-07).
+03_conflict_economy_analysis.R finished 2026-12-06 20:00:13 (2.8 min)
+Sensitivity analyses (section 14) started 2026-12-06 20:00:13
+Check R1a passed: base scenario reproduces the nine round shares and 8 like-season changes (max abs diff 0.0e+00).
+R1 done: 12 scenarios x 500 replicates.
+R2 done.
+R3 done: parallel recorded in 68 of 75 months used; after mid-2024 27 of 27.
+R4 done: MDE range without Rakhine 7.4-28.4%.
+Sensitivity analyses (section 14) finished 2026-12-06 20:00:39

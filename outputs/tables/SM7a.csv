@@ -1,0 +1,30 @@
+Quarter,Log points,Per cent,Middle 95% of placebo states (log points),States compared,Permutation p (rank),Rakhine markets,Markets in other states
+A. Quarterly estimates relative to July–September 2023,"","","","","","",""
+July–September 2020,0.126,13.4,−0.17–0.19,10,"",17,50
+October–December 2020,0.129,13.8,−0.15–0.18,10,"",19,53
+January–March 2021,0.083,8.7,−0.15–0.15,10,"",22,46
+April–June 2021,0.077,8.0,−0.13–0.11,10,"",24,56
+July–September 2021,0.032,3.3,−0.17–0.16,12,"",23,59
+October–December 2021,−0.028,−2.8,−0.17–0.13,12,"",21,61
+January–March 2022,−0.002,−0.2,−0.21–0.13,12,"",24,63
+April–June 2022,0.041,4.2,−0.22–0.12,12,"",27,51
+July–September 2022,0.063,6.5,−0.15–0.15,13,"",27,52
+October–December 2022,0.064,6.6,−0.14–0.11,13,"",31,60
+January–March 2023,−0.055,−5.3,−0.18–0.08,13,"",32,65
+April–June 2023,0.030,3.0,−0.10–0.08,13,"",27,63
+July–September 2023,0 (reference),0 (reference),"","","",32,60
+October–December 2023,0.284,32.8,−0.13–0.17,12,0.083 (1 of 12),30,52
+January–March 2024,0.796,121.7,−0.16–0.29,13,0.077 (1 of 13),22,48
+April–June 2024,0.738,109.3,−0.10–0.26,13,"",24,48
+July–September 2024,0.603,82.7,−0.32–0.43,13,"",26,43
+October–December 2024,0.550,73.4,−0.26–0.42,13,"",18,50
+January–March 2025,0.661,93.6,−0.26–0.36,13,"",29,62
+April–June 2025,0.517,67.7,−0.15–0.23,12,"",11,34
+July–September 2025,0.489,63.0,−0.20–0.49,13,"",8,45
+October–December 2025,0.402,49.5,−0.18–0.40,12,"",16,59
+January–March 2026,0.361,43.4,−0.16–0.53,13,"",10,81
+April–June 2026,0.377,45.7,−0.16–0.73,13,"",12,77
+July–September 2026 (July only),0.349,41.8,−0.16–0.40,13,0.154 (2 of 13),7,73
+B. Means over quarters,"","","","","","",""
+"Before the event, July 2020–June 2023",0.047,4.8,"",13,0.846 (11 of 13),"",""
+"After the event, from October 2023",0.511,66.7,"",13,0.077 (1 of 13),"",""

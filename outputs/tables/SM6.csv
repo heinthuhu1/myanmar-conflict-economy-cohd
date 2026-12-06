@@ -1,0 +1,76 @@
+Exposure,Fixed effects,Rakhine,Period,Observations (clusters),Elasticity,p,"Adjusted p, Holm (BH)",Smallest detectable difference (%)
+"A. WFP five-group cost, market-months, township violence","","","","","","","",""
+"Events, current and two previous months","Market, month",Included,July 2020–July 2026,"4,220 (134)",0.050 (0.027–0.072),<0.001,<0.001 (<0.001),11.7
+"Events, current month","Market, month",Included,July 2020–July 2026,"4,220 (134)",0.043 (0.019–0.067),<0.001,0.019 (0.004),9.7
+"Events, three to five months before","Market, month",Included,July 2020–July 2026,"4,220 (134)",0.043 (0.021–0.065),<0.001,0.005 (0.003),11.7
+"Fatalities, current and two previous months","Market, month",Included,July 2020–July 2026,"4,220 (134)",0.028 (0.013–0.043),<0.001,0.012 (0.003),9.2
+"Events, current and two previous months","Market, state-by-month",Included,July 2020–July 2026,"4,060 (133)",0.009 (−0.004–0.022),0.183,1.000 (0.419),6.7
+"Events, current and two previous months","Market, month",Excluded,July 2020–July 2026,"3,132 (119)",0.005 (−0.009–0.020),0.463,1.000 (0.629),7.4
+"Events, current and two previous months","Market, state-by-month",Excluded,July 2020–July 2026,"2,972 (118)",0.006 (−0.005–0.018),0.270,1.000 (0.453),5.9
+"Events, current and two previous months","Market, month",Included,February 2021–September 2023,"2,112 (81)",0.006 (−0.005–0.017),0.297,1.000 (0.453),5.4
+"Events, current and two previous months","Market, month",Excluded,February 2021–September 2023,"1,474 (68)",−0.001 (−0.016–0.014),0.917,1.000 (0.917),7.8
+"Events, current and two previous months","Market, month",Included,October 2023–July 2026,"1,706 (107)",0.035 (0.016–0.054),<0.001,0.012 (0.003),10.1
+"Events, current and two previous months","Market, month",Excluded,October 2023–July 2026,"1,354 (92)",0.005 (−0.010–0.019),0.520,1.000 (0.681),7.6
+"Events, following three months (placebo)","Market, month",Included,July 2020–July 2026,"4,139 (133)",0.033 (0.013–0.053),0.002,0.029 (0.029),10.9
+"Events, following three months (placebo)","Market, state-by-month",Included,July 2020–July 2026,"3,980 (132)",−0.005 (−0.018–0.008),0.468,1.000 (0.749),7.1
+"Events, following three months (placebo)","Market, month",Excluded,July 2020–July 2026,"3,058 (118)",−0.004 (−0.018–0.009),0.529,1.000 (0.749),7.1
+"Events, following three months (placebo)","Market, state-by-month",Excluded,July 2020–July 2026,"2,899 (117)",−0.001 (−0.013–0.011),0.849,1.000 (0.909),6.1
+"Events, following three months (placebo)","Market, month",Included,February 2021–September 2023,"2,112 (81)",−0.001 (−0.013–0.012),0.909,1.000 (0.909),6.5
+"Events, following three months (placebo)","Market, month",Excluded,February 2021–September 2023,"1,474 (68)",−0.004 (−0.016–0.009),0.578,1.000 (0.756),6.8
+"Events, following three months (placebo)","Market, month",Included,October 2023–July 2026,"1,626 (106)",−0.011 (−0.034–0.011),0.327,1.000 (0.749),12.7
+"Events, following three months (placebo)","Market, month",Excluded,October 2023–July 2026,"1,281 (91)",−0.005 (−0.026–0.016),0.651,1.000 (0.791),10.8
+"B. WFP five-group cost, state-months, violence per 100,000 people","","","","","","","",""
+"Events, current and two previous months, per 100,000 people","State, month",Included,July 2020–July 2026,595 (14),0.127 (0.039–0.215),0.082,1.000 (0.279),42.8
+"Events, current and two previous months, per 100,000 people","State, month",Excluded,July 2020–July 2026,524 (13),0.053 (−0.008–0.113),0.194,1.000 (0.419),28.4
+"Events, three to five months before, per 100,000 people","State, month",Included,July 2020–July 2026,595 (14),0.095 (0.029–0.161),0.041,1.000 (0.155),30.7
+"Events, three to five months before, per 100,000 people","State, month",Excluded,July 2020–July 2026,524 (13),0.048 (0.005–0.090),0.093,1.000 (0.288),19.1
+"Fatalities, current and two previous months, per 100,000 people","State, month",Included,July 2020–July 2026,595 (14),0.084 (0.003–0.165),0.186,1.000 (0.419),45.5
+"Fatalities, current and two previous months, per 100,000 people","State, month",Excluded,July 2020–July 2026,524 (13),0.015 (−0.045–0.075),0.713,1.000 (0.734),31.6
+"Events, following three months (placebo), per 100,000 people","State, month",Included,July 2020–July 2026,583 (14),0.114 (0.003–0.224),0.181,1.000 (0.749),56.9
+"Events, following three months (placebo), per 100,000 people","State, month",Excluded,July 2020–July 2026,513 (13),0.024 (−0.032–0.079),0.442,1.000 (0.749),25.7
+"C. JMMI six-group cost, township-months, township violence","","","","","","","",""
+"Events, current and two previous months","Township, month",Included,May 2025–August 2026,369 (73),−0.022 (−0.055–0.010),0.185,1.000 (0.419),17.6
+"Events, current month","Township, month",Included,May 2025–August 2026,369 (73),−0.005 (−0.031–0.021),0.691,1.000 (0.734),10.2
+"Events, three to five months before","Township, month",Included,May 2025–August 2026,369 (73),0.008 (−0.033–0.050),0.689,1.000 (0.734),23.6
+"Fatalities, current and two previous months","Township, month",Included,May 2025–August 2026,369 (73),0.004 (−0.015–0.023),0.700,1.000 (0.734),12.5
+"Events, current and two previous months","Township, state-by-month",Included,May 2025–August 2026,318 (66),−0.020 (−0.059–0.018),0.303,1.000 (0.453),20.9
+"Events, current and two previous months","Township, month",Excluded,May 2025–August 2026,254 (60),−0.021 (−0.060–0.018),0.296,1.000 (0.453),21.6
+"Events, following three months (placebo)","Township, month",Included,May 2025–August 2026,271 (58),−0.016 (−0.062–0.031),0.504,1.000 (0.749),25.3
+"Events, following three months (placebo)","Township, state-by-month",Included,May 2025–August 2026,223 (48),0.006 (−0.066–0.078),0.871,1.000 (0.909),42.1
+"Events, following three months (placebo)","Township, month",Excluded,May 2025–August 2026,177 (45),−0.016 (−0.048–0.016),0.320,1.000 (0.749),17.7
+"Events, current and two previous months (two-quote minimum)","Township, month",Included,May 2025–August 2026,469 (86),−0.018 (−0.044–0.009),0.197,1.000 (0.419),14.1
+"D. JMMI six-group cost, state-months, violence per 100,000 people","","","","","","","",""
+"Events, current and two previous months, per 100,000 people","State, month",Included,May 2025–August 2026,134 (14),−0.033 (−0.078–0.013),0.375,1.000 (0.532),19.0
+"Events, current and two previous months, per 100,000 people","State, month",Excluded,May 2025–August 2026,124 (13),−0.026 (−0.078–0.026),0.561,1.000 (0.706),22.0
+"Events, three to five months before, per 100,000 people","State, month",Included,May 2025–August 2026,134 (14),−0.031 (−0.061 to −0.001),0.036,1.000 (0.155),12.3
+"Events, three to five months before, per 100,000 people","State, month",Excluded,May 2025–August 2026,124 (13),−0.022 (−0.043 to −0.001),0.275,1.000 (0.453),8.5
+"Events, following three months (placebo), per 100,000 people","State, month",Included,May 2025–August 2026,108 (14),−0.028 (−0.085–0.029),0.385,1.000 (0.749),24.8
+"Events, following three months (placebo), per 100,000 people","State, month",Excluded,May 2025–August 2026,100 (13),−0.028 (−0.084–0.029),0.422,1.000 (0.749),24.9
+"E. MHWS six-group cost, state-rounds, violence per 100,000 people a month","","","","","","","",""
+"Events, fielding window","State, round",Included,Rounds 1–9,129 (16),0.082 (−0.018–0.182),0.306,1.000 (0.453),30.8
+"Events, fielding window","State, round",Excluded,Rounds 1–9,120 (15),0.026 (−0.060–0.111),0.603,1.000 (0.732),26.2
+"Fatalities, fielding window","State, round",Included,Rounds 1–9,129 (16),0.054 (−0.018–0.125),0.299,1.000 (0.453),29.9
+"Fatalities, fielding window","State, round",Excluded,Rounds 1–9,120 (15),0.015 (−0.049–0.078),0.679,1.000 (0.734),26.2
+"Events, three months before fielding","State, round",Included,Rounds 1–9,129 (16),0.103 (0.028–0.177),0.038,1.000 (0.155),22.3
+"Events, three months before fielding","State, round",Excluded,Rounds 1–9,120 (15),0.061 (0.001–0.121),0.036,1.000 (0.155),17.7
+"Events, three months after fielding (placebo)","State, round",Included,Rounds 1–9,129 (16),0.069 (−0.011–0.150),0.233,1.000 (0.749),23.6
+"Events, three months after fielding (placebo)","State, round",Excluded,Rounds 1–9,120 (15),0.050 (−0.052–0.153),0.423,1.000 (0.749),31.0
+F. Spatial exposure (robustness): violence in neighbouring townships and around markets,"","","","","","","",""
+"WFP: Events in neighbouring townships, current and two previous months (alone)","Market, month",Excluded,July 2020–July 2026,"3,132 (119)",−0.001 (−0.018–0.015),0.884,—,12.0
+"WFP: Events in own township, current and two previous months (with own-township events)","Market, month",Excluded,July 2020–July 2026,"3,132 (119)",0.007 (−0.009–0.023),0.372,—,8.1
+"WFP: Events in neighbouring townships, current and two previous months (with own-township events)","Market, month",Excluded,July 2020–July 2026,"3,132 (119)",−0.005 (−0.023–0.013),0.609,—,13.2
+WFP: Events within 25 km of the market (with the other distance bands),"Market, month",Excluded,July 2020–July 2026,"3,132 (119)",0.008 (−0.009–0.024),0.364,—,10.8
+WFP: Events 25 to 50 km from the market (with the other distance bands),"Market, month",Excluded,July 2020–July 2026,"3,132 (119)",−0.004 (−0.019–0.012),0.633,—,9.8
+WFP: Events 50 to 100 km from the market (with the other distance bands),"Market, month",Excluded,July 2020–July 2026,"3,132 (119)",0.001 (−0.025–0.027),0.953,—,22.7
+"WFP: Events in neighbouring townships, current and two previous months (alone)","Market, month",Included,July 2020–July 2026,"4,220 (134)",0.047 (0.027–0.066),<0.001,—,14.0
+"WFP: Events in own township, current and two previous months (with own-township events)","Market, month",Included,July 2020–July 2026,"4,220 (134)",0.036 (0.013–0.059),0.003,—,12.2
+"WFP: Events in neighbouring townships, current and two previous months (with own-township events)","Market, month",Included,July 2020–July 2026,"4,220 (134)",0.027 (0.008–0.046),0.005,—,13.5
+WFP: Events within 25 km of the market (with the other distance bands),"Market, month",Included,July 2020–July 2026,"4,220 (134)",0.030 (0.004–0.055),0.025,—,16.9
+WFP: Events 25 to 50 km from the market (with the other distance bands),"Market, month",Included,July 2020–July 2026,"4,220 (134)",0.013 (−0.004–0.031),0.133,—,11.0
+WFP: Events 50 to 100 km from the market (with the other distance bands),"Market, month",Included,July 2020–July 2026,"4,220 (134)",0.036 (0.013–0.059),0.003,—,19.2
+"JMMI: Events in neighbouring townships, current and two previous months (alone)","Township, month",Included,May 2025–August 2026,369 (73),−0.013 (−0.068–0.042),0.647,—,46.8
+"JMMI: Events in own township, current and two previous months (with own-township events)","Township, month",Included,May 2025–August 2026,369 (73),−0.022 (−0.055–0.011),0.198,—,18.0
+"JMMI: Events in neighbouring townships, current and two previous months (with own-township events)","Township, month",Included,May 2025–August 2026,369 (73),−0.012 (−0.067–0.042),0.656,—,45.8
+"JMMI: Events in neighbouring townships, current and two previous months (alone)","Township, month",Excluded,May 2025–August 2026,254 (60),−0.017 (−0.060–0.026),0.437,—,35.4
+"JMMI: Events in own township, current and two previous months (with own-township events)","Township, month",Excluded,May 2025–August 2026,254 (60),−0.022 (−0.062–0.018),0.286,—,22.3
+"JMMI: Events in neighbouring townships, current and two previous months (with own-township events)","Township, month",Excluded,May 2025–August 2026,254 (60),−0.019 (−0.060–0.022),0.366,—,33.9

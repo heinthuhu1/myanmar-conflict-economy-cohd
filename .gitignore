@@ -1,0 +1,15 @@
+# Third-party inputs are not redistributed: keep only the instructions
+data/raw/*
+!data/raw/README.md
+
+# Files written by the pipeline
+data/derived/
+
+# Optional reference series for reproduction checks (outputs of the companion costing pipeline)
+data/reference_checks/
+
+# R and system files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store

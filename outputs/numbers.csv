@@ -1,0 +1,435 @@
+key,value,unit,n,definition,location
+wfp_pre_markets_complete_min,49,markets,7 months,"WFP markets with all five groups priced, fewest in a month, July 2020-January 2021",2.2; Table 1
+wfp_pre_markets_complete_max,59,markets,7 months,"WFP markets with all five groups priced, most in a month, July 2020-January 2021",2.2; Table 1
+wfp_pre_states,11,states,80,states containing the WFP markets with a complete basket before the takeover (all border states or Rakhine),2.2; Table 1
+wfp_pre_markets_still_priced_2024,19,markets (monthly mean),12 months,"pre-takeover fixed markets still priced with a complete basket, monthly mean 2024",2.2; Table 2
+wfp_pre_markets_still_priced_2025,14.6363636363636,markets (monthly mean),12 months,"pre-takeover fixed markets still priced with a complete basket, monthly mean 2025",2.2
+wfp_fixed_markets,74,markets,74,fixed-market set: complete basket in July 2020-January 2021 and at least once afterwards,2.4; Table 1; Table 2; Figure 2
+wfp_fixed_states,9,states,9,fixed-state set: complete state-month basket (3-quote rule) before and after February 2021,2.4; Table 1; Figure 2
+wfp_quotes_from2020,34301,quotes,34301,"screened WFP quotes of six foods, July 2020-July 2026",Table 1
+wfp_fixed_markets_priced_jan2022,45,markets,"",fixed markets with a complete basket in January 2022,Table 2
+wfp_fixed_markets_priced_sep2025,12,markets,"",fixed markets with a complete basket in September 2025,Table 2
+wfp_fixed_market_usd_2022,0.906808133665089,ratio to Jul 2020-Jan 2021,74,"WFP five-group cost in US dollars (parallel rate), fixed markets, mean monthly index in 2022",3.2; Discussion; Table 2
+wfp_fixed_market_usd_2022_lo,0.878303487168566,ratio,500,"lower 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2022_hi,0.937391661048215,ratio,500,"upper 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2023,0.983671532291723,ratio to Jul 2020-Jan 2021,74,"WFP five-group cost in US dollars (parallel rate), fixed markets, mean monthly index in 2023",3.2; Discussion; Table 2
+wfp_fixed_market_usd_2023_lo,0.941326685252492,ratio,500,"lower 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2023_hi,1.03526355188101,ratio,500,"upper 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2024,1.36411991028843,ratio to Jul 2020-Jan 2021,74,"WFP five-group cost in US dollars (parallel rate), fixed markets, mean monthly index in 2024",3.2; Discussion; Table 2
+wfp_fixed_market_usd_2024_lo,1.26121071589189,ratio,500,"lower 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2024_hi,1.47790755168152,ratio,500,"upper 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2025,1.34774495040918,ratio to Jul 2020-Jan 2021,74,"WFP five-group cost in US dollars (parallel rate), fixed markets, mean monthly index in 2025",3.2; Discussion; Table 2
+wfp_fixed_market_usd_2025_lo,1.22055402439828,ratio,500,"lower 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2025_hi,1.5008201414565,ratio,500,"upper 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2026_janjul,1.41399706480576,ratio to Jul 2020-Jan 2021,74,"WFP five-group cost in US dollars (parallel rate), fixed markets, mean monthly index in 2026_janjul",3.2; Discussion; Table 2
+wfp_fixed_market_usd_2026_janjul_lo,1.29652011690175,ratio,500,"lower 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2026_janjul_hi,1.54763378025698,ratio,500,"upper 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_usd_2024_excl_rakhine,1.18088896924376,ratio to Jul 2020-Jan 2021,52,"WFP five-group cost in US dollars, fixed markets outside Rakhine, mean monthly index in 2024",3.2
+wfp_fixed_markets_excl_rakhine,52,markets,"",fixed markets outside Rakhine,Figure 2
+wfp_fixed_market_kyat_sep25_jan22,3.28953210236042,ratio,74,"WFP five-group cost in kyat, fixed-market index, September 2025 / January 2022",3.2; Table 2
+wfp_fixed_market_kyat_sep25_jan22_lo,2.77703736986513,ratio,500,"lower 95% limit, market-cluster bootstrap",3.2; Table 2
+wfp_fixed_market_kyat_sep25_jan22_hi,3.88684294456604,ratio,500,"upper 95% limit, market-cluster bootstrap",3.2; Table 2
+parallel_rate_sep25_jan22_monthly,2.38496071829405,ratio,2,"monthly parallel rate, September 2025 / January 2022",3.2
+mhws_kyat_r9_r1,2.39356643453169,ratio,14,"MHWS six-group HDB cost in kyat, round 9 (Sep 2025) / round 1 (Jan 2022), mean over the states priced in both",Abstract; 3.2; Table 2; Figure 2d
+mhws_kyat_r9_r1_lo,2.2334004790001,ratio,500,"lower 95% limit, vendor bootstrap",3.2; Table 2
+mhws_kyat_r9_r1_hi,2.51378344554851,ratio,500,"upper 95% limit, vendor bootstrap",3.2; Table 2
+mhws_states_r1_r9,14,states,14,MHWS states with a complete basket in rounds 1 and 9,3.2; Table 1; Table 2
+mhws_usd_r9_r1,1.00844256918006,ratio,14,"MHWS six-group HDB cost in US dollars (fielding-window parallel rate), round 9 / round 1",Abstract; 3.2; Table 2
+mhws_usd_r9_r1_lo,0.940962441884965,ratio,500,"lower 95% limit, vendor bootstrap",3.2; Table 2
+mhws_usd_r9_r1_hi,1.05909165487075,ratio,500,"upper 95% limit, vendor bootstrap",3.2; Table 2
+parallel_rate_fielding_r9_r1,2.37352776219854,ratio,2,"parallel rate averaged over the fielding windows, round 9 / round 1",Abstract; 3.2; Table 2
+mhws_kyat_r9_r1_about,2.39356643453169,ratio,14,the diet cost about 2.4 times as many kyat in 2025 as in early 2022 (same quantity as mhws_kyat_r9_r1),Discussion
+reconcile_wfp_usd_r9_r7,1.10821315779593,ratio,6,"WFP dollar cost, round 9 / round 7, states priced by both sources in both rounds (geometric mean; WFP averaged over the MHWS fielding window)",3.2
+reconcile_mhws_usd_r9_r7,1.08514848717285,ratio,6,"MHWS dollar cost, round 9 / round 7, states priced by both sources in both rounds (geometric mean; WFP averaged over the MHWS fielding window)",3.2
+reconcile_wfp_usd_r8_r7,1.38984633253891,ratio,5,"WFP dollar cost, round 8 / round 7, states priced by both sources in both rounds (geometric mean; WFP averaged over the MHWS fielding window)",3.2
+reconcile_mhws_usd_r8_r7,1.04411164642753,ratio,5,"MHWS dollar cost, round 8 / round 7, states priced by both sources in both rounds (geometric mean; WFP averaged over the MHWS fielding window)",3.2
+same_food_r7_r8_wfp_rice,-4.77755316465576,% change,9,"WFP dollar price of rice, round 7 -> 8, same states (supports 'prices of the same foods were broadly similar')",3.2
+same_food_r7_r8_mhws_rice,-8.60233156979952,% change,9,"MHWS dollar price of rice, round 7 -> 8, same states",3.2
+same_food_r7_r8_wfp_onion,33.1046594160733,% change,10,"WFP dollar price of onion, round 7 -> 8, same states (supports 'prices of the same foods were broadly similar')",3.2
+same_food_r7_r8_mhws_onion,23.554279380263,% change,10,"MHWS dollar price of onion, round 7 -> 8, same states",3.2
+same_food_r7_r8_wfp_pulses,11.73933447817,% change,9,"WFP dollar price of pulses, round 7 -> 8, same states (supports 'prices of the same foods were broadly similar')",3.2
+same_food_r7_r8_mhws_pulses,12.0761160606193,% change,9,"MHWS dollar price of pulses, round 7 -> 8, same states",3.2
+same_food_r7_r8_wfp_cooking_oil,30.7443003792855,% change,6,"WFP dollar price of cooking_oil, round 7 -> 8, same states (supports 'prices of the same foods were broadly similar')",3.2
+same_food_r7_r8_mhws_cooking_oil,30.0663211282308,% change,6,"MHWS dollar price of cooking_oil, round 7 -> 8, same states",3.2
+share_unaff_min_round,56.4984778859598,%,9 rounds,"lowest round share of people unable to afford the diet, all priced states (round 1)",Abstract
+share_unaff_max_round,73.6641739595267,%,9 rounds,"highest round share unable to afford the diet, all priced states",Abstract; 3.1
+share_unaff_r1,56.4984778859598,%,15 states; 11227 households,"share unable to afford the diet, round 1, all priced states",3.1; Table 2; SM2a
+share_unaff_r1_lo,55.4664619676072,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r1_hi,58.1232599913049,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r1_aff,11227,households,"","households in the affordability sample, round 1, all priced states",Table 2; SM2a
+states_r1_aff,15,states,"","states with a complete basket, round 1",Table 2; SM2a
+share_unaff_r2,61.1563495244057,%,16 states; 11680 households,"share unable to afford the diet, round 2, all priced states",SM2a
+share_unaff_r2_lo,60.072810068757,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r2_hi,62.5566355653673,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r2_aff,11680,households,"","households in the affordability sample, round 2, all priced states",Table 2; SM2a
+states_r2_aff,16,states,"","states with a complete basket, round 2",Table 2; SM2a
+share_unaff_r3,66.2090943354029,%,13 states; 11225 households,"share unable to afford the diet, round 3, all priced states",SM2a
+share_unaff_r3_lo,65.017867347637,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r3_hi,67.2757711431274,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r3_aff,11225,households,"","households in the affordability sample, round 3, all priced states",Table 2; SM2a
+states_r3_aff,13,states,"","states with a complete basket, round 3",Table 2; SM2a
+share_unaff_r4,71.9334498589725,%,15 states; 12421 households,"share unable to afford the diet, round 4, all priced states",SM2a
+share_unaff_r4_lo,70.8510942075809,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r4_hi,72.8055022304779,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r4_aff,12421,households,"","households in the affordability sample, round 4, all priced states",Table 2; SM2a
+states_r4_aff,15,states,"","states with a complete basket, round 4",Table 2; SM2a
+share_unaff_r5,64.7901391005856,%,16 states; 12217 households,"share unable to afford the diet, round 5, all priced states",SM2a
+share_unaff_r5_lo,63.3557299102871,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r5_hi,65.7672404766284,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r5_aff,12217,households,"","households in the affordability sample, round 5, all priced states",Table 2; SM2a
+states_r5_aff,16,states,"","states with a complete basket, round 5",Table 2; SM2a
+share_unaff_r6,73.6641739595267,%,15 states; 12198 households,"share unable to afford the diet, round 6, all priced states",3.1; Table 2; SM2a
+share_unaff_r6_lo,72.4258722118328,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r6_hi,74.9820944412659,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r6_aff,12198,households,"","households in the affordability sample, round 6, all priced states",Table 2; SM2a
+states_r6_aff,15,states,"","states with a complete basket, round 6",Table 2; SM2a
+share_unaff_r7,65.1066271966468,%,14 states; 11939 households,"share unable to afford the diet, round 7, all priced states",SM2a
+share_unaff_r7_lo,63.8694860025448,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r7_hi,66.4939175721193,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r7_aff,11939,households,"","households in the affordability sample, round 7, all priced states",Table 2; SM2a
+states_r7_aff,14,states,"","states with a complete basket, round 7",Table 2; SM2a
+share_unaff_r8,72.1392781870533,%,11 states; 10860 households,"share unable to afford the diet, round 8, all priced states",SM2a
+share_unaff_r8_lo,70.5782395569592,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r8_hi,73.3547744584748,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r8_aff,10860,households,"","households in the affordability sample, round 8, all priced states",Table 2; SM2a
+states_r8_aff,11,states,"","states with a complete basket, round 8",Table 2; SM2a
+share_unaff_r9,66.2472051337084,%,15 states; 11303 households,"share unable to afford the diet, round 9, all priced states",3.1; Table 2; SM2a
+share_unaff_r9_lo,64.8717765630136,%,500,"lower 95% limit, joint vendor x household bootstrap",3.1; Table 2
+share_unaff_r9_hi,67.461316794093,%,500,"upper 95% limit, joint vendor x household bootstrap",3.1; Table 2
+households_r9_aff,11303,households,"","households in the affordability sample, round 9, all priced states",Table 2; SM2a
+states_r9_aff,15,states,"","states with a complete basket, round 9",Table 2; SM2a
+share_unaff_later_rounds_min,61.1563495244057,%,rounds 2-9,lowest share in rounds 2-9,3.1
+worst_round,6,round,"",round with the highest share unable to afford (states common with round 1),Table 2
+fixed_states_all_rounds,10,states,"","states priced in all nine rounds (fixed set in Figure 1, SM2a, SM4, SM5)",Figure 1 note; Figure 3 note; SM notes
+trend_season_adjusted,0.265230235608266,points a year,9 rounds,"season-adjusted linear trend in the share unable to afford, all priced states",Abstract; 2.6; 3.1; Table 2
+trend_season_adjusted_lo,-2.95133415479867,points a year,9 rounds,"lower 95% limit, t(4), residual and bootstrap variance",Abstract; 3.1; Table 2
+trend_season_adjusted_hi,3.4817946260152,points a year,9 rounds,upper 95% limit,Abstract; 3.1; Table 2
+change_r1_r9,10.2270644038895,points,14 states; 22069 households,"change in the share unable to afford, round 1 -> 9, states priced in both rounds",3.1; Table 2; SM2b
+change_r1_r9_lo,7.99394665156369,points,500,lower 95% limit,3.1; Table 2; SM2b
+change_r1_r9_hi,11.7195646605625,points,500,upper 95% limit,3.1; Table 2; SM2b
+costpart_fx_r1_r9,0.715668844471928,points,14 states; 22069 households,"diet-cost part of the change, round 1 -> 9, parallel-rate deflator (Shapley)",3.1
+costpart_fx_r1_r9_lo,-0.707924039197034,points,500,lower 95% limit,3.1
+costpart_fx_r1_r9_hi,1.53374199294702,points,500,upper 95% limit,3.1
+incomepart_fx_r1_r9,9.51139555941759,points,14 states; 22069 households,"income part of the change, round 1 -> 9, parallel-rate deflator (Shapley)",3.1
+incomepart_fx_r1_r9_lo,7.97230830372847,points,500,lower 95% limit,3.1
+incomepart_fx_r1_r9_hi,11.0712230566453,points,500,upper 95% limit,3.1
+states_r1_r9,14,states,"",states priced in rounds 1 and 9,3.1; Table 2; SM2b
+households_r1_r9,22069,households,"",households pooled over rounds 1 and 9,Table 1; Table 2
+change_r2_r7,4.38470094622712,points,14 states; 23342 households,"change in the share unable to afford, round 2 -> 7, states priced in both rounds",3.1; Table 2; SM2b
+change_r2_r7_lo,2.48807893413521,points,500,lower 95% limit,3.1; Table 2; SM2b
+change_r2_r7_hi,6.09874938605255,points,500,upper 95% limit,3.1; Table 2; SM2b
+costpart_fx_r2_r7,-0.716795591325459,points,14 states; 23342 households,"diet-cost part of the change, round 2 -> 7, parallel-rate deflator (Shapley)",3.1
+costpart_fx_r2_r7_lo,-1.68715505186903,points,500,lower 95% limit,3.1
+costpart_fx_r2_r7_hi,0.200908380221537,points,500,upper 95% limit,3.1
+incomepart_fx_r2_r7,5.10149653755257,points,14 states; 23342 households,"income part of the change, round 2 -> 7, parallel-rate deflator (Shapley)",3.1
+incomepart_fx_r2_r7_lo,3.220145543954,points,500,lower 95% limit,3.1
+incomepart_fx_r2_r7_hi,6.72541344655414,points,500,upper 95% limit,3.1
+states_r2_r7,14,states,"",states priced in rounds 2 and 7,3.1; Table 2; SM2b
+households_r2_r7,23342,households,"",households pooled over rounds 2 and 7,Table 1; Table 2
+change_r2_r5,3.6337895761799,points,16 states; 23897 households,"change in the share unable to afford, round 2 -> 5, states priced in both rounds",3.1; Table 2; SM2b
+change_r2_r5_lo,1.6190046142997,points,500,lower 95% limit,3.1; Table 2; SM2b
+change_r2_r5_hi,4.92425607455043,points,500,upper 95% limit,3.1; Table 2; SM2b
+costpart_fx_r2_r5,0.252623240229549,points,16 states; 23897 households,"diet-cost part of the change, round 2 -> 5, parallel-rate deflator (Shapley)",3.1
+costpart_fx_r2_r5_lo,-0.964616099031985,points,500,lower 95% limit,3.1
+costpart_fx_r2_r5_hi,0.858030624068119,points,500,upper 95% limit,3.1
+incomepart_fx_r2_r5,3.38116633595035,points,16 states; 23897 households,"income part of the change, round 2 -> 5, parallel-rate deflator (Shapley)",3.1
+incomepart_fx_r2_r5_lo,1.79487254298856,points,500,lower 95% limit,3.1
+incomepart_fx_r2_r5_hi,4.66025416547197,points,500,upper 95% limit,3.1
+states_r2_r5,16,states,"",states priced in rounds 2 and 5,3.1; Table 2; SM2b
+households_r2_r5,23897,households,"",households pooled over rounds 2 and 5,Table 1; Table 2
+change_r5_r7,0.681858258442414,points,14 states; 23683 households,"change in the share unable to afford, round 5 -> 7, states priced in both rounds",3.1; Table 2; SM2b
+change_r5_r7_lo,-0.792195764565946,points,500,lower 95% limit,3.1; Table 2; SM2b
+change_r5_r7_hi,2.9163583641383,points,500,upper 95% limit,3.1; Table 2; SM2b
+costpart_fx_r5_r7,-0.875918693955924,points,14 states; 23683 households,"diet-cost part of the change, round 5 -> 7, parallel-rate deflator (Shapley)",3.1
+costpart_fx_r5_r7_lo,-1.54037006278098,points,500,lower 95% limit,3.1
+costpart_fx_r5_r7_hi,0.18918864798097,points,500,upper 95% limit,3.1
+incomepart_fx_r5_r7,1.55777695239834,points,14 states; 23683 households,"income part of the change, round 5 -> 7, parallel-rate deflator (Shapley)",3.1
+incomepart_fx_r5_r7_lo,-0.0493663050996463,points,500,lower 95% limit,3.1
+incomepart_fx_r5_r7_hi,3.19928802205271,points,500,upper 95% limit,3.1
+states_r5_r7,14,states,"",states priced in rounds 5 and 7,3.1; Table 2; SM2b
+households_r5_r7,23683,households,"",households pooled over rounds 5 and 7,Table 1; Table 2
+change_r4_r8,0.109843096754925,points,11 states; 21809 households,"change in the share unable to afford, round 4 -> 8, states priced in both rounds",3.1; Table 2; SM2b
+change_r4_r8_lo,-1.74118830953707,points,500,lower 95% limit,3.1; Table 2; SM2b
+change_r4_r8_hi,1.79750974712675,points,500,upper 95% limit,3.1; Table 2; SM2b
+costpart_fx_r4_r8,0.596593334759371,points,11 states; 21809 households,"diet-cost part of the change, round 4 -> 8, parallel-rate deflator (Shapley)",3.1
+costpart_fx_r4_r8_lo,-0.273716853340276,points,500,lower 95% limit,3.1
+costpart_fx_r4_r8_hi,1.31118502167576,points,500,upper 95% limit,3.1
+incomepart_fx_r4_r8,-0.486750238004446,points,11 states; 21809 households,"income part of the change, round 4 -> 8, parallel-rate deflator (Shapley)",3.1
+incomepart_fx_r4_r8_lo,-2.0382799342579,points,500,lower 95% limit,3.1
+incomepart_fx_r4_r8_hi,1.02275189191704,points,500,upper 95% limit,3.1
+states_r4_r8,11,states,"",states priced in rounds 4 and 8,3.1; Table 2; SM2b
+households_r4_r8,21809,households,"",households pooled over rounds 4 and 8,Table 1; Table 2
+change_r3_r9,0.060150546055926,points,12 states; 21640 households,"change in the share unable to afford, round 3 -> 9, states priced in both rounds",3.1; Table 2; SM2b
+change_r3_r9_lo,-1.70016083073901,points,500,lower 95% limit,3.1; Table 2; SM2b
+change_r3_r9_hi,1.80037039858552,points,500,upper 95% limit,3.1; Table 2; SM2b
+costpart_fx_r3_r9,4.97940725324363,points,12 states; 21640 households,"diet-cost part of the change, round 3 -> 9, parallel-rate deflator (Shapley)",3.1
+costpart_fx_r3_r9_lo,3.87772347699839,points,500,lower 95% limit,3.1
+costpart_fx_r3_r9_hi,5.98969040000934,points,500,upper 95% limit,3.1
+incomepart_fx_r3_r9,-4.9192567071877,points,12 states; 21640 households,"income part of the change, round 3 -> 9, parallel-rate deflator (Shapley)",3.1
+incomepart_fx_r3_r9_lo,-6.33784261880824,points,500,lower 95% limit,3.1
+incomepart_fx_r3_r9_hi,-3.3383189920972,points,500,upper 95% limit,3.1
+states_r3_r9,12,states,"",states priced in rounds 3 and 9,3.1; Table 2; SM2b
+households_r3_r9,21640,households,"",households pooled over rounds 3 and 9,Table 1; Table 2
+change_r6_r9,-7.42245056746492,points,14 states; 23008 households,"change in the share unable to afford, round 6 -> 9, states priced in both rounds",3.1; Table 2; SM2b
+change_r6_r9_lo,-9.40039004584881,points,500,lower 95% limit,3.1; Table 2; SM2b
+change_r6_r9_hi,-5.61915766097069,points,500,upper 95% limit,3.1; Table 2; SM2b
+costpart_fx_r6_r9,0.601963061638039,points,14 states; 23008 households,"diet-cost part of the change, round 6 -> 9, parallel-rate deflator (Shapley)",3.1
+costpart_fx_r6_r9_lo,-0.415944489419024,points,500,lower 95% limit,3.1
+costpart_fx_r6_r9_hi,1.26865043162007,points,500,upper 95% limit,3.1
+incomepart_fx_r6_r9,-8.02441362910296,points,14 states; 23008 households,"income part of the change, round 6 -> 9, parallel-rate deflator (Shapley)",3.1
+incomepart_fx_r6_r9_lo,-9.76139795824082,points,500,lower 95% limit,3.1
+incomepart_fx_r6_r9_hi,-6.4216631592073,points,500,upper 95% limit,3.1
+states_r6_r9,14,states,"",states priced in rounds 6 and 9,3.1; Table 2; SM2b
+households_r6_r9,23008,households,"",households pooled over rounds 6 and 9,Table 1; Table 2
+change_r3_r6,7.33574909709711,points,13 states; 22802 households,"change in the share unable to afford, round 3 -> 6, states priced in both rounds",3.1; Table 2; SM2b
+change_r3_r6_lo,5.81273055186179,points,500,lower 95% limit,3.1; Table 2; SM2b
+change_r3_r6_hi,9.34360138746427,points,500,upper 95% limit,3.1; Table 2; SM2b
+costpart_fx_r3_r6,4.30824933081283,points,13 states; 22802 households,"diet-cost part of the change, round 3 -> 6, parallel-rate deflator (Shapley)",3.1
+costpart_fx_r3_r6_lo,3.5084418637112,points,500,lower 95% limit,3.1
+costpart_fx_r3_r6_hi,5.37940734041517,points,500,upper 95% limit,3.1
+incomepart_fx_r3_r6,3.02749976628428,points,13 states; 22802 households,"income part of the change, round 3 -> 6, parallel-rate deflator (Shapley)",3.1
+incomepart_fx_r3_r6_lo,1.63013349699199,points,500,lower 95% limit,3.1
+incomepart_fx_r3_r6_hi,4.58686936350901,points,500,upper 95% limit,3.1
+states_r3_r6,13,states,"",states priced in rounds 3 and 6,3.1; Table 2; SM2b
+households_r3_r6,22802,households,"",households pooled over rounds 3 and 6,Table 1; Table 2
+households_r1_14states,10865,households,"",households in round 1 on the 14 states priced in rounds 1 and 9,Table 1
+households_r9_14states,11204,households,"",households in round 9 on the 14 states priced in rounds 1 and 9,Table 1
+premium_feb2021,1.00149158320904,%,1,"parallel premium over the official rate, February 2021 (first month observed)",2.5
+premium_mar2021,1.24991271559249,%,1,"parallel premium, March 2021",2.5
+official_mean_from_aug2022,2100.46510204082,kyat per USD,49,"official reference rate, mean August 2022-August 2026 (held near 2,100)",3.2
+premium_first_month_above_100,202407,yyyymm,"",first month in which the parallel premium exceeded 100%,3.2
+premium_peak,162.044518981552,%,"",highest parallel premium,3.2
+premium_peak_month,202408,yyyymm,"",month of the highest parallel premium,3.2
+fx_months_table1,92,months,"","months of exchange-rate data, January 2019-August 2026",Table 1
+passthrough_6m_five_group,1.17576646419189,elasticity,65 monthly changes,"cumulative pass-through, parallel rate to the WFP five-group cost index, months 0-6",3.2; Table 2; SM3
+passthrough_6m_five_group_lo,0.579772856990096,elasticity,65,"lower 95% limit, Newey-West (6 lags)",3.2; Table 2
+passthrough_6m_five_group_hi,1.77176007139369,elasticity,65,upper 95% limit,3.2; Table 2
+passthrough_months,65,monthly changes,"",monthly changes in the pass-through regression,3.2; Table 2
+passthrough_impact_palm_oil,0.737682290044067,elasticity,65,"within-month pass-through (month 0), palm_oil",3.2
+passthrough_impact_onion,0.725066403882447,elasticity,65,"within-month pass-through (month 0), onion",3.2
+passthrough_impact_rice,0.312767957937232,elasticity,65,"within-month pass-through (month 0), rice",3.2
+passthrough_2rates_parallel,0.729821301889118,elasticity,62 months,"cumulative pass-through over months 0-2 from the parallel rate, both rates in one model, five-group cost",3.2; SM3
+passthrough_2rates_parallel_lo,0.220165033094856,elasticity,62,"lower 95% limit, Newey-West (4 lags)",3.2
+passthrough_2rates_parallel_hi,1.23947757068338,elasticity,62,upper 95% limit,3.2
+passthrough_2rates_official,0.342069715376474,elasticity,62 months,"cumulative pass-through over months 0-2 from the official rate, both rates in one model, five-group cost",3.2; SM3
+passthrough_2rates_official_lo,-0.886805878937913,elasticity,62,"lower 95% limit, Newey-West (4 lags)",3.2
+passthrough_2rates_official_hi,1.57094530969086,elasticity,62,upper 95% limit,3.2
+remit_share_hh_r1,11.0063990803786,%,11516 households,"households receiving any remittance, round 1, all households interviewed (household-weighted)",Abstract; 3.3; Table 2; SM5a
+remit_share_hh_r1_lo,10.4077354745478,%,500,"lower 95% limit, household bootstrap",3.3; Table 2
+remit_share_hh_r1_hi,11.6646561729958,%,500,upper 95% limit,3.3; Table 2
+remit_households_r1,11516,households,"","households interviewed, round 1 (remittance sample)",Table 2
+remit_share_hh_r9,18.6815823463264,%,11505 households,"households receiving any remittance, round 9, all households interviewed (household-weighted)",Abstract; 3.3; Table 2; SM5a
+remit_share_hh_r9_lo,17.8141539884274,%,500,"lower 95% limit, household bootstrap",3.3; Table 2
+remit_share_hh_r9_hi,19.509748033208,%,500,upper 95% limit,3.3; Table 2
+remit_households_r9,11505,households,"","households interviewed, round 9 (remittance sample)",Table 2
+remit_income_share_r1,4.00193065847536,%,11516,"remittances as a share of total household income, round 1",3.3
+remit_income_share_r9,9.42633836759944,%,11505,"remittances as a share of total household income, round 9",3.3
+remit_households_min,11505,households,9 rounds,fewest households per round in the remittance sample,Table 1
+remit_households_max,12860,households,9 rounds,most households per round in the remittance sample,Table 1
+remit_cf_r9_all_states,4.21124954390573,points,15 states; 11303 households,"rise in the share unable to afford if remittance income were removed, round 9, all priced states",Table 2; SM5a
+remit_cf_r9_all_states_lo,3.66928804248014,points,500,"lower 95% limit, joint bootstrap",Table 2
+remit_cf_r9_all_states_hi,4.67894149177311,points,500,upper 95% limit,Table 2
+wage_constr_men_r1,4.12805506881439,person-days of the HDB,10 states; 9114 reports,"men's construction wage in person-days of the diet, round 1 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; Table 2; SM4
+wage_constr_men_r2,3.86666715181647,person-days of the HDB,10 states; 9167 reports,"men's construction wage in person-days of the diet, round 2 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; SM4
+wage_constr_men_r3,3.60630298523272,person-days of the HDB,10 states; 9378 reports,"men's construction wage in person-days of the diet, round 3 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; SM4
+wage_constr_men_r4,2.62690715075111,person-days of the HDB,10 states; 9633 reports,"men's construction wage in person-days of the diet, round 4 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; SM4
+wage_constr_men_r5,3.00559150016024,person-days of the HDB,10 states; 9566 reports,"men's construction wage in person-days of the diet, round 5 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; SM4
+wage_constr_men_r6,2.69963690884073,person-days of the HDB,10 states; 9529 reports,"men's construction wage in person-days of the diet, round 6 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; SM4
+wage_constr_men_r7,2.72169210557683,person-days of the HDB,10 states; 9753 reports,"men's construction wage in person-days of the diet, round 7 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; SM4
+wage_constr_men_r8,2.72209019033913,person-days of the HDB,10 states; 9392 reports,"men's construction wage in person-days of the diet, round 8 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; SM4
+wage_constr_men_r9,3.61967050842517,person-days of the HDB,10 states; 9464 reports,"men's construction wage in person-days of the diet, round 9 (median across fixed states of 10% trimmed state means)",Abstract; 3.3; Table 2; SM4
+wage_constr_men_r1_lo,4.05849911993311,person-days,200,"lower 95% limit, wage-report bootstrap",3.3; Table 2
+wage_constr_men_r1_hi,4.19547283371733,person-days,200,upper 95% limit,3.3; Table 2
+wage_constr_men_reports_r1,9114,reports,"","men's construction wage reports, round 1",Table 2
+wage_constr_women_r1,3.09595111280663,person-days of the HDB,7418,"women's construction wage in person-days of the diet, round 1",3.3; SM4
+wage_constr_men_r9_lo,3.58420032817109,person-days,200,"lower 95% limit, wage-report bootstrap",3.3; Table 2
+wage_constr_men_r9_hi,3.65990660858706,person-days,200,upper 95% limit,3.3; Table 2
+wage_constr_men_reports_r9,9464,reports,"","men's construction wage reports, round 9",Table 2
+wage_constr_women_r9,2.7594651840306,person-days of the HDB,7853,"women's construction wage in person-days of the diet, round 9",3.3; SM4
+wage_states,10,states,"",states with all four wage types in every round,3.3; Table 1; Table 2; Figure 3 note
+wage_reports_min,7210,reports,36 cells,fewest wage reports per wage type and round (fixed states),Table 1
+wage_reports_max,9753,reports,36 cells,most wage reports per wage type and round (fixed states),Table 1
+wage_lean_fall_2022_2023_pct,-25.1411509267151,%,"","change in men's construction wage purchasing power, lean season 2022 (round 3) to 2023 (round 6)",Discussion
+wage_hot_fall_2022_2024_pct,-29.6114198943076,%,"","change in men's construction wage purchasing power, hot season 2022 (round 2) to 2024 (round 7)",Discussion
+wage_ratio_women_men_min,0.750187044436129,ratio,9 rounds,"women's to men's construction wage, median across states, lowest round",3.3
+wage_ratio_women_men_max,0.768956272711014,ratio,9 rounds,"women's to men's construction wage, median across states, highest round",3.3
+wage_gap_change_r6,0.0207935415879311,log points,SE 0.006,"change in the log ratio of women's to men's wages, round 6 against round 1 (narrowing of about 2%)",3.3; SM4
+wage_gap_change_r8,0.015309322273453,log points,SE 0.007,"change in the log ratio of women's to men's wages, round 8 against round 1",3.3; SM4
+wage_constr_men_r1_low_violence,4.14622158745292,person-days,4 states,"men's construction wage purchasing power, round 1, low-violence states",3.3
+wage_constr_men_r3_low_violence,3.5172277042122,person-days,4 states,"men's construction wage purchasing power, round 3, low-violence states",3.3
+wage_constr_men_r6_low_violence,2.51825650526899,person-days,4 states,"men's construction wage purchasing power, round 6, low-violence states",3.3
+wage_constr_men_r9_low_violence,3.66647389191955,person-days,4 states,"men's construction wage purchasing power, round 9, low-violence states",3.3
+wage_constr_men_r1_middle_violence,4.23111166371889,person-days,4 states,"men's construction wage purchasing power, round 1, middle-violence states",3.3
+wage_constr_men_r3_middle_violence,3.61259467515986,person-days,4 states,"men's construction wage purchasing power, round 3, middle-violence states",3.3
+wage_constr_men_r6_middle_violence,2.83842576226828,person-days,4 states,"men's construction wage purchasing power, round 6, middle-violence states",3.3
+wage_constr_men_r9_middle_violence,3.26807554809734,person-days,4 states,"men's construction wage purchasing power, round 9, middle-violence states",3.3
+wage_constr_men_r1_high_violence,4.01825253686606,person-days,2 states,"men's construction wage purchasing power, round 1, high-violence states",3.3
+wage_constr_men_r3_high_violence,3.60434180427656,person-days,2 states,"men's construction wage purchasing power, round 3, high-violence states",3.3
+wage_constr_men_r6_high_violence,2.72816181385561,person-days,2 states,"men's construction wage purchasing power, round 6, high-violence states",3.3
+wage_constr_men_r9_high_violence,3.65800088284992,person-days,2 states,"men's construction wage purchasing power, round 9, high-violence states",3.3
+wage_high_violence_states,2,states,"",high-violence states with wages in every round,3.3
+income_change_casual_wage_work_r2_r7,-0.043211739307015,person-days per person per day,14 states; 11403 and 11939 households,"change in mean income from casual wage work, round 2 -> 7 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_casual_wage_work_r4_r8,-0.0445986289100158,person-days per person per day,11 states; 10949 and 10860 households,"change in mean income from casual wage work, round 4 -> 8 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_casual_wage_work_r1_r9,-0.0797846847464072,person-days per person per day,14 states; 10865 and 11204 households,"change in mean income from casual wage work, round 1 -> 9 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_salaried_work_r2_r7,-0.0629995258252092,person-days per person per day,14 states; 11403 and 11939 households,"change in mean income from salaried work, round 2 -> 7 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_salaried_work_r4_r8,0.0023149824971149,person-days per person per day,11 states; 10949 and 10860 households,"change in mean income from salaried work, round 4 -> 8 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_salaried_work_r1_r9,-0.00446073477704795,person-days per person per day,14 states; 10865 and 11204 households,"change in mean income from salaried work, round 1 -> 9 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_own_farm_livestock_or_fishing_r2_r7,0.420327351125637,person-days per person per day,14 states; 11403 and 11939 households,"change in mean income from own farm, livestock or fishing, round 2 -> 7 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_own_farm_livestock_or_fishing_r4_r8,0.154125559285959,person-days per person per day,11 states; 10949 and 10860 households,"change in mean income from own farm, livestock or fishing, round 4 -> 8 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_own_farm_livestock_or_fishing_r1_r9,-0.595888311048189,person-days per person per day,14 states; 10865 and 11204 households,"change in mean income from own farm, livestock or fishing, round 1 -> 9 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_non_farm_enterprise_r2_r7,-0.15367000008435,person-days per person per day,14 states; 11403 and 11939 households,"change in mean income from non-farm enterprise, round 2 -> 7 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_non_farm_enterprise_r4_r8,-0.0451648345719187,person-days per person per day,11 states; 10949 and 10860 households,"change in mean income from non-farm enterprise, round 4 -> 8 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_non_farm_enterprise_r1_r9,-0.159351328736151,person-days per person per day,14 states; 10865 and 11204 households,"change in mean income from non-farm enterprise, round 1 -> 9 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_rent_r2_r7,-0.000362866134008041,person-days per person per day,14 states; 11403 and 11939 households,"change in mean income from rent, round 2 -> 7 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_rent_r4_r8,-0.00683513970116043,person-days per person per day,11 states; 10949 and 10860 households,"change in mean income from rent, round 4 -> 8 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_rent_r1_r9,0.00463323457270579,person-days per person per day,14 states; 10865 and 11204 households,"change in mean income from rent, round 1 -> 9 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_remittances_domestic_r2_r7,-0.0246485186329462,person-days per person per day,14 states; 11403 and 11939 households,"change in mean income from remittances, domestic, round 2 -> 7 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_remittances_domestic_r4_r8,0.0052700042470533,person-days per person per day,11 states; 10949 and 10860 households,"change in mean income from remittances, domestic, round 4 -> 8 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_remittances_domestic_r1_r9,0.0106401359920328,person-days per person per day,14 states; 10865 and 11204 households,"change in mean income from remittances, domestic, round 1 -> 9 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_remittances_international_r2_r7,0.0285601037917941,person-days per person per day,14 states; 11403 and 11939 households,"change in mean income from remittances, international, round 2 -> 7 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_remittances_international_r4_r8,0.0312770225189003,person-days per person per day,11 states; 10949 and 10860 households,"change in mean income from remittances, international, round 4 -> 8 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_remittances_international_r1_r9,0.0564551837503388,person-days per person per day,14 states; 10865 and 11204 households,"change in mean income from remittances, international, round 1 -> 9 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_total_r2_r7,0.163994804933898,person-days per person per day,14 states; 11403 and 11939 households,"change in mean income from total, round 2 -> 7 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_total_r4_r8,0.0963889653659271,person-days per person per day,11 states; 10949 and 10860 households,"change in mean income from total, round 4 -> 8 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+income_change_total_r1_r9,-0.767756504992729,person-days per person per day,14 states; 10865 and 11204 households,"change in mean income from total, round 1 -> 9 (sign supports 3.3: casual wage fell, enterprise fell, international remittances rose)",3.3; SM5b
+remit_cf_r1_fixed_states,1.91892994595686,points,10 states; 9834 households,"rise in the share unable to afford if remittances were removed, round 1, ten states priced in every round",3.3; SM5a
+remit_cf_r1_fixed_states_lo,1.63201428684635,points,200,lower 95% limit,3.3
+remit_cf_r1_fixed_states_hi,2.17488102852532,points,200,upper 95% limit,3.3
+remit_cf_r9_fixed_states,4.0483163235899,points,10 states; 10394 households,"rise in the share unable to afford if remittances were removed, round 9, ten states priced in every round",3.3; SM5a
+remit_cf_r9_fixed_states_lo,3.59417933221436,points,200,lower 95% limit,3.3
+remit_cf_r9_fixed_states_hi,4.61922575151884,points,200,upper 95% limit,3.3
+remit_hhfe_unaff,-16.5479815966711,points,79734 household-rounds,"household fixed effects: share unable to afford when receiving remittances (fixed states, state x round effects)",3.3
+remit_hhfe_unaff_lo,-18.1066932032638,points,"","lower 95% limit, clustered by household",3.3
+remit_hhfe_unaff_hi,-14.9892699900785,points,"",upper 95% limit,3.3
+remit_hhfe_other_income_pct,-32.8738401229488,%,79734 household-rounds,household fixed effects: income from other sources per HDB equivalent when receiving remittances (about a third less),3.3
+panel_households_2plus,19038,households,"",households observed in at least two rounds (fixed states),2.6
+gradient_wfp_excl_rakhine,0.00537564873607802,elasticity,3132 market-months; 119 townships,"WFP five-group cost on log(1 + township events, t..t-2), market and month effects, without Rakhine",Abstract; 3.4; Table 2; SM6
+gradient_wfp_excl_rakhine_lo,-0.00892401906710142,elasticity,"","lower 95% limit, clustered by township",3.4; Table 2
+gradient_wfp_excl_rakhine_hi,0.0196753165392575,elasticity,"",upper 95% limit,3.4; Table 2
+gradient_wfp_excl_rakhine_n,3132,market-months,"",market-months in the main design without Rakhine,3.4; Table 2
+gradient_wfp_excl_rakhine_townships,119,townships,"","township clusters, main design without Rakhine",3.4; Table 2
+gradient_wfp_excl_rakhine_mde,7.40397377218893,%,"","smallest detectable cost difference (80% power) at the 90th percentile of exposure, main design without Rakhine",3.4; Table 2
+gradient_wfp_with_rakhine,0.049550118387004,elasticity,4220,same design with Rakhine,3.4
+gradient_wfp_with_rakhine_lo,0.0273586630639147,elasticity,"",lower 95% limit,3.4
+gradient_wfp_with_rakhine_hi,0.0717415737100933,elasticity,"",upper 95% limit,3.4
+gradient_wfp_market_months_with_rakhine,4220,market-months,"",market-months in the WFP conflict models with Rakhine,Table 1
+gradient_wfp_lead_placebo,0.032872141051279,elasticity,"","violence in the following three months (placebo), with Rakhine",3.4
+gradient_wfp_state_by_month,0.00885403320060742,elasticity,4060,"with Rakhine, market and state-by-month effects",3.4
+gradient_wfp_state_by_month_lo,-0.00412191530725757,elasticity,"",lower 95% limit,3.4
+gradient_wfp_state_by_month_hi,0.0218299817084724,elasticity,"",upper 95% limit,3.4
+gradient_mde_jmmi_township,17.5915705403353,%,"","smallest detectable difference, JMMI township design (lower end of the quoted 18-28%)",3.4
+gradient_mde_wfp_state_excl_rakhine,28.3545541426255,%,"","smallest detectable difference, WFP state design without Rakhine (upper end of the quoted 18-28%)",3.4
+gradient_n_nonplacebo,34,specifications,"",non-placebo specifications for the multiplicity adjustment,2.6; SM6 note
+gradient_n_placebo,17,specifications,"",placebo specifications,SM6 note
+gradient_excl_rakhine_min_holm,1,p,"",smallest Holm-adjusted p among specifications without Rakhine (none notable),3.4
+gradient_state_clusters_min,13,states,"",fewest clusters in the state designs,2.6; SM6 note
+gradient_state_clusters_max,16,states,"",most clusters in the state designs,2.6; SM6 note
+jmmi_township_months,378,township-months,82,JMMI township-months with a complete six-group basket,Table 1
+jmmi_townships,82,townships,"",JMMI townships with a complete basket,Table 1
+jmmi_township_months_model,369,township-months,"",JMMI township-months in the conflict model,Table 1
+jmmi_townships_model,73,townships,"",JMMI townships in the conflict model,Table 1
+jmmi_state_months,134,state-months,"",JMMI state-months with a complete basket in the state design,Table 1
+jmmi_states,14,states,"",JMMI states,Table 1
+acled_events,63462,events,"","ACLED political-violence events (battles, explosions/remote violence, violence against civilians), January 2021-September 2026",2.5; Table 1
+spatial_wfp_neighbours_with_own_excl_rakhine,-0.00476348691476835,elasticity,3132 obs; 119 clusters,"WFP, own and neighbours, nbr_3, excl. Rakhine; 95% CI -0.023 to 0.013; p 0.609; smallest detectable difference 13.2%",SM6 panel F (robustness)
+spatial_wfp_own_with_neighbours_excl_rakhine,0.00716818655264076,elasticity,3132 obs; 119 clusters,"WFP, own and neighbours, events_3, excl. Rakhine; 95% CI -0.009 to 0.023; p 0.372; smallest detectable difference 8.1%",SM6 panel F (robustness)
+spatial_wfp_ring0_25_excl_rakhine,0.00771973420008343,elasticity,3132 obs; 119 clusters,"WFP, distance rings, r0_25_3, excl. Rakhine; 95% CI -0.009 to 0.024; p 0.364; smallest detectable difference 10.8%",SM6 panel F (robustness)
+spatial_wfp_ring25_50_excl_rakhine,-0.00373876755937881,elasticity,3132 obs; 119 clusters,"WFP, distance rings, r25_50_3, excl. Rakhine; 95% CI -0.019 to 0.012; p 0.633; smallest detectable difference 9.8%",SM6 panel F (robustness)
+spatial_wfp_ring50_100_excl_rakhine,0.00078878460088258,elasticity,3132 obs; 119 clusters,"WFP, distance rings, r50_100_3, excl. Rakhine; 95% CI -0.025 to 0.027; p 0.953; smallest detectable difference 22.7%",SM6 panel F (robustness)
+spatial_wfp_neighbours_with_own_all,0.0273559673556581,elasticity,4220 obs; 134 clusters,"WFP, own and neighbours, nbr_3, all; 95% CI 0.008 to 0.046; p 0.005; smallest detectable difference 13.5%",SM6 panel F (robustness)
+spatial_jmmi_neighbours_with_own_all,-0.012362514871978,elasticity,369 obs; 73 clusters,"JMMI, own and neighbours, nbr_3, all; 95% CI -0.067 to 0.042; p 0.656; smallest detectable difference 45.8%",SM6 panel F (robustness)
+rakhine_q4_23_logpts,0.283982514362425,log points,13 states,"Rakhine minus other states, WFP five-group cost, q4_23, relative to July-September 2023",3.4; Table 2; SM7a
+rakhine_q4_23_pct,32.8409702459106,%,13 states,"same, per cent (100 x (exp(b) - 1)), q4_23",Abstract; 3.4; Discussion; Table 2; SM7a
+rakhine_q4_23_p,0.0833333333333333,permutation p,11 placebo states with this estimate,"permutation p, q4_23",3.4; Table 2; SM7a
+rakhine_q1_24_logpts,0.796178663008369,log points,13 states,"Rakhine minus other states, WFP five-group cost, q1_24, relative to July-September 2023",3.4; Table 2; SM7a
+rakhine_q1_24_pct,121.705261529793,%,13 states,"same, per cent (100 x (exp(b) - 1)), q1_24",Abstract; 3.4; Discussion; Table 2; SM7a
+rakhine_q1_24_p,0.0769230769230769,permutation p,12 placebo states with this estimate,"permutation p, q1_24",3.4; Table 2; SM7a
+rakhine_last_logpts,0.349364171139398,log points,13 states,"Rakhine minus other states, WFP five-group cost, last, relative to July-September 2023",3.4; Table 2; SM7a
+rakhine_last_pct,41.8165551279069,%,13 states,"same, per cent (100 x (exp(b) - 1)), last",Abstract; 3.4; Discussion; Table 2; SM7a
+rakhine_last_p,0.153846153846154,permutation p,12 placebo states with this estimate,"permutation p, last",3.4; Table 2; SM7a
+rakhine_post_mean_logpts,0.510767528940573,log points,13 states,"Rakhine minus other states, WFP five-group cost, post_mean, relative to July-September 2023",3.4; Table 2; SM7a
+rakhine_post_mean_pct,66.656984477009,%,13 states,"same, per cent (100 x (exp(b) - 1)), post_mean",Abstract; 3.4; Discussion; Table 2; SM7a
+rakhine_post_mean_p,0.0769230769230769,permutation p,12 placebo states with this estimate,"permutation p, post_mean",3.4; Table 2; SM7a
+rakhine_pre_mean_logpts,0.0465791820352853,log points,13 states,"Rakhine minus other states, WFP five-group cost, pre_mean, relative to July-September 2023",3.4; Table 2; SM7a
+rakhine_pre_mean_pct,4.76810333007944,%,13 states,"same, per cent (100 x (exp(b) - 1)), pre_mean",Abstract; 3.4; Discussion; Table 2; SM7a
+rakhine_pre_mean_p,0.846153846153846,permutation p,12 placebo states with this estimate,"permutation p, pre_mean",3.4; Table 2; SM7a
+rakhine_states_compared,13,states,"",Rakhine and the placebo states with markets before and after the event,2.6; 3.4; Table 2; Figure 4 note
+rakhine_min_p,0.0769230769230769,p,"",smallest attainable permutation p (1/13),2.6; Discussion; Table 2; Figure 4 note
+rakhine_markets_q_from_apr2025_min,7,markets,"",fewest Rakhine markets with a complete basket per quarter from April 2025,3.4
+rakhine_markets_q_from_apr2025_max,16,markets,"",most Rakhine markets with a complete basket per quarter from April 2025,3.4
+rakhine_placebo_date_2021Q3_p,0.583333333333333,permutation p,11,"placebo event date after 2021Q3 in Rakhine, mean of the next two quarters (-0.044 log points)",3.4; SM7c
+rakhine_placebo_date_2022Q3_p,0.461538461538462,permutation p,12,"placebo event date after 2022Q3 in Rakhine, mean of the next two quarters (-0.053 log points)",3.4; SM7c
+rakhine_balanced_q1_24_pct,135.434849331605,%,61 markets,Jan-Mar 2024 estimate on markets observed in both 2023Q3 and 2024Q1,3.4; SM7c
+rakhine_synth_q1_24_pct,104.354549782193,%,5 donors,"synthetic-control gap, January-March 2024",3.4; SM7c
+rakhine_item_onion_nov23_mar24_pct,196.175598349075,%,13,"onion price, Rakhine relative to other states, November 2023-March 2024 against July 2020-October 2023 (WFP)",3.4; SM7b
+rakhine_item_tomato_nov23_mar24_pct,94.5069667676974,%,13,"tomato price, Rakhine relative to other states, November 2023-March 2024 against July 2020-October 2023 (WFP)",3.4; SM7b
+rakhine_item_palm_oil_nov23_mar24_pct,83.4041062020397,%,13,"palm_oil price, Rakhine relative to other states, November 2023-March 2024 against July 2020-October 2023 (WFP)",3.4; SM7b
+rakhine_item_egg_nov23_mar24_pct,54.4296606481096,%,13,"egg price, Rakhine relative to other states, November 2023-March 2024 against July 2020-October 2023 (WFP)",3.4; SM7b
+rakhine_item_pulses_nov23_mar24_pct,53.9888830691931,%,13,"pulses price, Rakhine relative to other states, November 2023-March 2024 against July 2020-October 2023 (WFP)",3.4; SM7b
+rakhine_item_rice_nov23_mar24_pct,4.66795447984614,%,13,"rice price, Rakhine relative to other states, November 2023-March 2024 against July 2020-October 2023 (WFP)",3.4; SM7b
+rakhine_item_rice_2025_26_pct,-18.1652354253567,%,"","rice price, Rakhine relative to other states, January 2025-July 2026 (WFP)",3.4; SM7b
+rakhine_item_rice_2025_26_p,0.307692307692308,permutation p,"",permutation p for the same,3.4; SM7b
+rakhine_mhws_rice_pct,30.273225940655,%,17,"MHWS vendor price of rice, Rakhine relative to the interior, rounds 7-9 against 1-6",3.4; SM7b
+rakhine_mhws_fresh_fish_pct,69.5149190097924,%,17,"MHWS vendor price of fresh_fish, Rakhine relative to the interior, rounds 7-9 against 1-6",3.4; SM7b
+rakhine_mhws_chicken_meat_pct,37.916737018852,%,17,"MHWS vendor price of chicken_meat, Rakhine relative to the interior, rounds 7-9 against 1-6",3.4; SM7b
+mhws_other_border_max_abs_pct,12.7749095654875,%,"","largest absolute premium of any food in the other border states, MHWS vendor prices (little premium)",3.4
+border_pooled_pct,20.8824498096033,%,8 border states; 499 random sets,"other border states pooled against the interior, mean after October 2023 (WFP)",3.4; Discussion; Table 2; SM7c
+border_pooled_p,0.016,permutation p,499,permutation p over random state sets of the same size,3.4; Table 2; SM7c
+border_pooled_states,8,states,"",other border states with WFP markets before and after the event,3.4; Table 2
+border_single_state_min_p,0.0833333333333333,permutation p,8,smallest permutation p of a single other border state (mean post effect) - no single state stood apart,3.4
+zones_2015_multiple_national,2.5,ratio,MPLCS 2015,"2015 least-cost recommended diet / staple-only diet (Mahrt et al. 2019, published)",3.5
+zones_multiple_national_2022,4.4205559602808,ratio,13 states,"HDB cost / cost of the same energy from rice, 2022, population-weighted over the MHWS states with a basket in each of 2022-2025",3.5
+zones_spread_2022,1.111476613342,ratio,5 zones,"spread between zones (highest / lowest relative cost), 2022",3.5
+zones_coastal_rel_2022,0.99376719611402,ratio,"","coastal zone (Rakhine and Tanintharyi) cost relative to national, 2022",3.5
+zones_spearman_multiple_2022,0.9,Spearman,5 zones,"rank correlation with 2015, cost as a multiple of staple energy, 2022",3.5
+zones_spearman_relcost_2022,0,Spearman,5 zones,"rank correlation with 2015, relative cost, 2022 (did not persist)",3.5
+zones_multiple_national_2025,3.69043965138719,ratio,13 states,"HDB cost / cost of the same energy from rice, 2025, population-weighted over the MHWS states with a basket in each of 2022-2025",3.5
+zones_spread_2025,1.46773658084786,ratio,5 zones,"spread between zones (highest / lowest relative cost), 2025",3.5
+zones_coastal_rel_2025,1.35708364166556,ratio,"","coastal zone (Rakhine and Tanintharyi) cost relative to national, 2025",3.5
+zones_spearman_multiple_2025,0.8,Spearman,5 zones,"rank correlation with 2015, cost as a multiple of staple energy, 2025",3.5
+zones_spearman_relcost_2025,-0.1,Spearman,5 zones,"rank correlation with 2015, relative cost, 2025 (did not persist)",3.5
+zones_spread_2015,1.24444444444444,ratio,5 zones,"spread between zones in 2015 (CoRD relative to national, published)",3.5
+zones_spearman_income_r1,0.872081599272381,Spearman,5 zones,"rank correlation with 2015, share unable to afford, income rule, round 1",3.5
+zones_spearman_food_r1,0.205195670417031,Spearman,5 zones,"rank correlation with 2015, share unable to afford, food-spending rule, round 1",3.5
+food_rule_unaff_r1,81.8537064177549,%,14 states; 10973 households,"share unable to afford under the food-spending rule, round 1, states priced in rounds 1 and 9",3.5
+food_rule_unaff_r1_lo,81.1744283937359,%,200,"lower 95% limit, household bootstrap",3.5
+food_rule_unaff_r1_hi,82.6180878734194,%,200,upper 95% limit,3.5
+zones_spearman_income_r9,0.615587011251093,Spearman,5 zones,"rank correlation with 2015, share unable to afford, income rule, round 9",3.5
+zones_spearman_food_r9,0.820782681668123,Spearman,5 zones,"rank correlation with 2015, share unable to afford, food-spending rule, round 9",3.5
+food_rule_unaff_r9,81.3004700852494,%,14 states; 11551 households,"share unable to afford under the food-spending rule, round 9, states priced in rounds 1 and 9",3.5
+food_rule_unaff_r9_lo,80.57242661254,%,200,"lower 95% limit, household bootstrap",3.5
+food_rule_unaff_r9_hi,82.1628257822371,%,200,upper 95% limit,3.5
+wfp_markets_before_cut,140,markets,"",WFP markets with any retail quote September 2024-February 2025,3.5; Table 1; SM1
+wfp_markets_kept_after_cut,85,markets,"","of those, markets with any quote March-August 2025",3.5; Table 1; SM1
+monitoring_kept_state_violence_pp,21.6851954333016,percentage points fewer kept per log unit,140 markets; 13 states,"markets less often kept where state violence per head was higher (linear probability, sign reversed)",3.5
+monitoring_kept_state_violence_pp_lo,9.78808020116626,points,"",lower 95% limit (clustered by state),3.5
+monitoring_kept_state_violence_pp_hi,33.582310665437,points,"",upper 95% limit,3.5
+monitoring_kept_state_violence_wild_p,0.044044044044044,p,999,wild cluster bootstrap p,3.5
+monitoring_kept_adjusted_pp,10.0393006350564,percentage points fewer kept per log unit,98 markets,"same, adjusted for foods priced, reporting regularity and pre-cut price level (markets with a complete basket before the cut)",3.5
+monitoring_kept_adjusted_pp_lo,-7.78765600336823,points,"",lower 95% limit,3.5
+monitoring_kept_adjusted_pp_hi,27.8662572734811,points,"",upper 95% limit,3.5
+monitoring_kept_adjusted_n,98,markets,"",markets in the adjusted model,3.5
+monitoring_kept_within_state,-1.25286558622486,percentage points per log unit,140 markets; p 0.76,township violence within states (state effects): absent,3.5
+monitoring_kept_within_state_adjusted,1.5081713475386,percentage points per log unit,98 markets; p 0.81,"township violence within states, adjusted",3.5
+coverage_feb_mar2025_total_pct,-39.1161007708496,%,89 -> 26 markets,"change in the median five-group cost across WFP markets, February to March 2025 (kyat)",3.5
+coverage_feb_mar2025_price_pct,-9.78301866239048,% of February level,24 markets,price part: change in the median on markets priced in both months,3.5
+coverage_feb_mar2025_coverage_pct,-29.3330821084592,% of February level,"",coverage part: the rest (which markets reported),3.5
+coverage_feb_mar2025_markets_both,24,markets,"",markets priced in both February and March 2025,3.5
+meb_ratio_median,1.81158586814009,ratio,126 state-months; 14 states,"HDB per average household member / MEB food component (basis c), median over state-months",Discussion; Table 2
+meb_ratio_p25,1.71283297033855,ratio,126,lower quartile,Table 2
+meb_ratio_p75,1.96618260212455,ratio,126,upper quartile,Table 2
+meb_state_months,126,state-months,"",JMMI state-months with the full MEB basket and an HDB cost,Discussion; Table 1; Table 2
+meb_states,14,states,"",states in the MEB comparison,Discussion; Table 2
+meb_share_of_hdb,55.2002539645925,%,"",MEB food component as a share of the HDB cost at the median ratio (just over half),Discussion
+meb_spearman_violence,-0.0901098901098901,Spearman,14 states,"Spearman correlation across states of the mean HDB / MEB ratio with violence per 100,000 people, May 2025-August 2026",Discussion
+meb_spearman_violence_p,0.756,permutation p,5000,permutation p,Discussion
+meb_ratio_state_min,1.63963012617257,ratio,Chin,lowest state mean of the HDB / MEB ratio,Results
+meb_ratio_state_max,2.17269358880832,ratio,Ayeyarwady,highest state mean of the HDB / MEB ratio,Results
+meb_share_state_min,46.0258181434815,%,Ayeyarwady,"MEB food component as a share of the HDB cost, lowest state",Results
+meb_share_state_max,60.9893648596421,%,Chin,"MEB food component as a share of the HDB cost, highest state",Results
+figure_fixed_states_note,10,states,"",Figure 1 note: ten states priced in all nine rounds (filled points),Figure 1 note
+figure_wage_states_note,10,states,"",Figure 3 note: ten states with all four wage types in every round,Figure 3 note
+figure_rakhine_states_note,13,states,"",Figure 4 note: largest of the 13 states (permutation p 0.077),Figure 4 note
+setting_bootstrap_replicates,500,replicates,"","bootstrap replicates for diet costs, affordability and market indices",2.7; SM notes
+setting_wild_bootstrap_draws,999,draws,"",wild cluster bootstrap draws (Rademacher),SM6 note
+setting_fe_bootstrap_replicates,200,replicates,"","bootstrap replicates for wages, income by source, fixed-state remittances and zones",not stated in the text

@@ -1,0 +1,10 @@
+round,fielding,season,states,households,current_rule,rule_52pct_income,rule_total_income,food_spending_rule,current_rule_same_sample_as_food,wage_person_days_men_construction,wage_days_per_household_day,mean_hdb_equivalents_per_household
+1,December 2021–February 2022,Post-harvest dry,15,11227,56.5 (55.5-58.3),66.9 (65.3-68.3),41.8 (40.5-44.0),"81.9 (81.2-82.6); 14 states, 10,973 households",56.0 (54.9-57.2),4.13 (4.06-4.20); 10 states,1.07,4.41
+2,April–June 2022,"Hot, pre-monsoon",16,11680,61.2 (60.0-62.8),72.7 (71.5-74.1),46.8 (45.5-48.6),not asked,"",3.87 (3.84-3.92); 10 states,1.08,4.17
+3,July–August 2022,Monsoon,13,11225,66.2 (64.9-67.2),77.5 (76.3-78.7),51.3 (49.9-52.7),not asked,"",3.61 (3.55-3.63); 10 states,1.14,4.10
+4,October–December 2022,Main harvest,15,12421,71.9 (70.8-72.8),82.4 (81.5-83.1),59.6 (58.2-60.6),not asked,"",2.63 (2.60-2.65); 10 states,1.52,4.00
+5,March–June 2023,"Hot, pre-monsoon",16,12217,64.8 (63.3-65.6),75.9 (74.6-76.7),51.7 (49.9-52.7),not asked,"",3.01 (2.97-3.04); 10 states,1.31,3.94
+6,August–November 2023,Monsoon,15,12198,73.7 (72.4-75.0),83.1 (82.0-84.3),61.7 (60.5-63.5),not asked,"",2.70 (2.67-2.73); 10 states,1.44,3.90
+7,April–June 2024,"Hot, pre-monsoon",14,11939,65.1 (63.7-66.4),76.0 (74.6-77.1),53.1 (51.2-54.8),not asked,"",2.72 (2.69-2.75); 10 states,1.42,3.88
+8,October–December 2024,Main harvest,11,10860,72.1 (70.6-73.4),81.4 (80.3-82.6),59.7 (58.1-61.3),not asked,"",2.72 (2.69-2.75); 10 states,1.40,3.81
+9,July–November 2025,Monsoon,15,11303,66.2 (65.0-67.6),76.5 (75.1-77.5),50.9 (49.2-52.2),"81.3 (80.6-82.2); 14 states, 11,551 households",66.2 (65.2-67.4),3.62 (3.58-3.66); 10 states,1.09,3.95

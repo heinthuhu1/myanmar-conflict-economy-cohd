@@ -1,0 +1,20 @@
+Check,Log points,Per cent,p,Comparison
+A. Placebo event dates in Rakhine,"","","",""
+"Event placed after July–September 2021, mean of October–December 2021 and January–March 2022",−0.044,−4.3,0.583,Permutation over 11 placebo states
+"Event placed after July–September 2022, mean of October–December 2022 and January–March 2023",−0.053,−5.2,0.462,Permutation over 12 placebo states
+B. Markets observed both before and after the event,"","","",""
+October–December 2023 (61 markets),0.337,40.1,0.083,Permutation over 11 placebo states
+January–March 2024 (61 markets),0.856,135.4,0.083,Permutation over 11 placebo states
+July 2026 (61 markets),0.689,99.2,0.083,Permutation over 11 placebo states
+Mean after the event (61 markets),0.576,77.9,0.083,Permutation over 11 placebo states
+Mean before the event (61 markets),0.081,8.4,0.500,Permutation over 11 placebo states
+"C. Synthetic control, Rakhine minus synthetic Rakhine","","","",""
+"Mean gap, October 2023–December 2024",0.515,67.4,0.167,Rank of post-to-pre fit ratio among Rakhine and 5 donor states
+"Gap, July–September 2023",−0.049,−4.8,"",""
+"Gap, October–December 2023",0.292,34.0,"",""
+"Gap, January–March 2024",0.715,104.4,"",""
+"Gap, April–June 2024",0.648,91.2,"",""
+"Gap, July–September 2024",0.525,69.1,"",""
+"Gap, October–December 2024",0.394,48.3,"",""
+D. Other border states pooled,"","","",""
+"8 border states against the interior, mean after October 2023",0.190,20.9,0.016,Permutation over 499 random sets of 8 states

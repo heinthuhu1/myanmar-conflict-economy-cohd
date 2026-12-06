@@ -1,0 +1,39 @@
+Food,Window or comparison,Log points,Per cent,Permutation p,SE (log points),Rakhine markets or vendor quotes,States
+"A. WFP markets, Rakhine relative to other states, against July 2020–October 2023","","","","","","",""
+Onion,November 2023–March 2024,1.086,196.2,0.077,"",34,13
+Onion,April–December 2024,1.146,214.6,0.077,"",38,13
+Onion,January 2025–July 2026,0.918,150.4,0.077,"",39,13
+Tomato,November 2023–March 2024,0.665,94.5,0.077,"",22,13
+Tomato,April–December 2024,0.497,64.5,0.077,"",16,13
+Tomato,January 2025–July 2026,0.142,15.2,1.000,"",28,13
+Palm oil,November 2023–March 2024,0.607,83.4,0.077,"",34,13
+Palm oil,April–December 2024,0.398,48.9,0.077,"",35,13
+Palm oil,January 2025–July 2026,0.243,27.5,0.231,"",41,13
+Egg,November 2023–March 2024,0.435,54.4,0.077,"",34,13
+Egg,April–December 2024,0.720,105.5,0.077,"",39,13
+Egg,January 2025–July 2026,0.493,63.7,0.077,"",39,13
+Pulses,November 2023–March 2024,0.432,54.0,0.154,"",33,13
+Pulses,April–December 2024,0.557,74.5,0.077,"",38,13
+Pulses,January 2025–July 2026,0.367,44.4,0.231,"",39,13
+Rice,November 2023–March 2024,0.046,4.7,0.769,"",34,13
+Rice,April–December 2024,0.018,1.8,1.000,"",38,13
+Rice,January 2025–July 2026,−0.200,−18.2,0.308,"",40,13
+"B. MHWS vendor prices, rounds 7–9 against rounds 1–6, relative to interior states","","","","","","",""
+Rice,Rakhine,0.264,30.3,"",0.017,231,17
+Rice,Other border states,0.045,4.6,"",0.042,"",17
+Fresh fish,Rakhine,0.528,69.5,"",0.023,197,17
+Fresh fish,Other border states,−0.004,−0.4,"",0.078,"",17
+Dried fish,Rakhine,0.304,35.5,"",0.044,168,17
+Dried fish,Other border states,0.041,4.1,"",0.092,"",17
+Chicken,Rakhine,0.321,37.9,"",0.016,219,17
+Chicken,Other border states,0.044,4.5,"",0.035,"",17
+Onion,Rakhine,0.604,82.9,"",0.021,240,17
+Onion,Other border states,0.120,12.8,"",0.054,"",17
+Cooking oil,Rakhine,0.423,52.7,"",0.041,239,17
+Cooking oil,Other border states,0.067,6.9,"",0.058,"",17
+Pulses,Rakhine,0.262,30.0,"",0.033,120,15
+Pulses,Other border states,0.033,3.3,"",0.044,"",15
+Potato,Rakhine,0.281,32.5,"",0.018,209,17
+Potato,Other border states,0.021,2.2,"",0.026,"",17
+Banana,Rakhine,0.004,0.4,"",0.068,243,17
+Banana,Other border states,−0.055,−5.3,"",0.082,"",17

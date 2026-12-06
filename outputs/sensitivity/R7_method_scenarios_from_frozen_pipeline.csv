@@ -1,0 +1,11 @@
+scenario,sample,jmmi_last12_median_usd,jmmi_last12_median_mmk,mhws_all_rounds_median_usd,jmmi_fixed_state_change_pct,mhws_r1_r9_change_pct,n_jmmi_last12,n_mhws,jmmi_matched_change_pct,jmmi_usd_pct_vs_base,mhws_usd_pct_vs_base
+Baseline,common,1.351787,5624.53443,0.954127,18.988383,0.844257,114,130,16.174449,0,0
+Baseline,own complete set,1.351787,5624.53443,0.954127,18.988383,0.844257,114,130,16.174449,0,0
+Outlier screen pooled across months,common,1.351787,5624.53443,0.954127,18.988383,0.844257,114,130,16.174449,0,0
+Outlier screen pooled across months,own complete set,1.351787,5624.53443,0.954127,18.988383,0.844257,114,130,16.174449,0,0
+No outlier screen,common,1.351787,5624.53443,0.954127,18.994473,0.844257,114,130,16.180538,0,0
+No outlier screen,own complete set,1.348325,5623.516659,0.954127,18.994473,0.844257,115,130,16.180538,-0.256074,0
+Minimum 2 quotes per state-month-item,common,1.343918,5612.024708,0.954127,20.060294,0.844257,114,130,17.22101,-0.582129,0
+Minimum 2 quotes per state-month-item,own complete set,1.331908,5597.60255,0.961406,19.480002,0.844257,120,139,16.654442,-1.470588,0.762846
+Minimum 3 distinct vendors per state-month-item,common,1.351787,5624.53443,0.954127,18.988383,0.844257,114,130,16.174449,0,0
+Minimum 3 distinct vendors per state-month-item,own complete set,1.351787,5624.53443,0.954127,18.988383,0.844257,114,130,16.174449,0,0
