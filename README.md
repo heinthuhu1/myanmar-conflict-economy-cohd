@@ -139,6 +139,6 @@ Tables are written in their published layout (UTF-8, with en dashes and minus si
 
 If you use this code or these data, please cite the paper:
 
-> Thu, H., Shin, S., Samosir, Y.A., Baek, Y., Gu, Y. and Ali, S.H. (YEAR). How healthy diet affordability followed Myanmar's conflict economy. JOURNAL, VOLUME, PAGES. DOI: [to be added]
+> Hein Thu, Soye Shin, Yoshida Aussiana Samosir, Yeji Baek, Yuxuan Gu and Shahmir H. Ali (2026). How healthy diet affordability followed Myanmar's conflict economy. Working paper. Full citation details will be added on publication.
 
-and the replication package: [repository URL and archive DOI to be added].
+and the replication package: https://github.com/heinthuhu1/myanmar-conflict-economy-cohd
